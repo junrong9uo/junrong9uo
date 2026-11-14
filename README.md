@@ -1,4 +1,6 @@
-# Lawrence Guo
+# Junrong Guo
+
+Or you can call me Lawrence :)
 
 FinTech developer building practical systems at the intersection of finance, data, and software.
 
@@ -11,11 +13,7 @@ My work spans quantitative research, market-data infrastructure, financial tooli
 - Digital assets, Web3, and emerging technologies
 
 ## Featured work
-- [mlquant](https://github.com/Lawrenceeeeeeee/mlquant) — A point-in-time A-share factor research platform with reproducible backtests and offline reporting.
+- [mlquant](https://github.com/junrong9uo/mlquant) — A point-in-time A-share factor research platform with reproducible backtests and offline reporting.
 
 ## Beyond work
 I also build side projects driven by curiosity—experiments, tools, and ideas worth exploring.
-<!---
-Lawrenceeeeeeee/Lawrenceeeeeeee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
